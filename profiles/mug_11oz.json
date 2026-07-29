@@ -1,0 +1,13 @@
+{
+  "name": "Taza 11 oz envolvente - A4 horizontal",
+  "page_label": "A4H",
+  "page_width_mm": 297,
+  "page_height_mm": 210,
+  "margin_mm": 10,
+  "gap_mm": 10,
+  "item_width_mm": 240,
+  "item_height_mm": 90,
+  "minimum_dpi": 120,
+  "recommended_dpi": 200,
+  "allowed_formats": ["JPEG", "PNG"]
+}

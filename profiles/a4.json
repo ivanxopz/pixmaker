@@ -1,0 +1,12 @@
+{
+  "name": "A4 - piezas 60 x 90 mm",
+  "page_width_mm": 210,
+  "page_height_mm": 297,
+  "margin_mm": 5,
+  "gap_mm": 4,
+  "item_width_mm": 60,
+  "item_height_mm": 90,
+  "minimum_dpi": 120,
+  "recommended_dpi": 200,
+  "allowed_formats": ["JPEG", "PNG"]
+}
